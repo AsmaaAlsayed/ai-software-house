@@ -1,0 +1,14 @@
+# Personal Claude Code settings
+.claude/settings.local.json
+
+# Installer copy and old download (the real files live in .claude/)
+_software-house-kit/
+*.zip
+
+# Secrets and build output
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+dist/
